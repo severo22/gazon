@@ -30,4 +30,8 @@ export const routes: Routes = [
     path: 'sucesso',
     loadComponent: () => import('./sucesso/sucesso.page').then( m => m.SucessoPage)
   },
+  {
+    path: 'figma',
+    loadComponent: () => import('./figma/figma.page').then( m => m.FigmaPage)
+  },
 ];
