@@ -1,20 +1,38 @@
 <ion-header [translucent]="true">
-  <ion-toolbar>
-    <ion-title>
-      Blank
-    </ion-title>
+  <ion-toolbar color="danger" class="ion-text-center">
+    <p></p>
+    <ion-title>GasOn!</ion-title>
   </ion-toolbar>
 </ion-header>
 
-<ion-content [fullscreen]="true">
-  <ion-header collapse="condense">
-    <ion-toolbar>
-      <ion-title size="large">Blank</ion-title>
-    </ion-toolbar>
-  </ion-header>
 
-  <div id="container">
-    <strong>Ready to create an app?</strong>
-    <p>Start with Ionic <a target="_blank" rel="noopener noreferrer" href="https://ionicframework.com/docs/components">UI Components</a></p>
+<ion-content class="ion-padding" style="--background: var(--ion-color-danger);" [fullscreen]="true">
+  <!-- Div da imagem em fundo branco no topo -->
+  <div style="background:white; padding: 16px; margin-bottom: 16px; border-radius: 8px;">
+    <div style="display:flex; justify-content:center; align-items:center;">
+      <img src="assets/gasfam.jpg" alt="Família de botijões"
+        style="width:110%; max-width:370px; border-radius:24px; box-shadow:0 2px 8px rgba(0,0,0,0.08);" />
+    </div>
+  </div>
+
+  <!-- Conteúdo abaixo com fundo vermelho -->
+  <div style="color:white;" class="ion-text-center">
+    <div class="oval">
+      <h1>Seja Bem Vindo</h1>
+    </div>
+    <P></P>
+    <div class="welcome-text">
+      Efetue o seu login
+    
+    <p></p>
+  </div>
+    <ion-button expand="block" class="custom-btn" color="light" (click)="irParaLogin()">
+      <span class="btn-login">Login</span>
+    </ion-button>
+    <P></P>
+    <ion-button expand="block" class="custom-btn" color="light" (click)="irParaCadastro()">
+      <span class="btn-cadastrar">Cadastrar</span>
+    </ion-button>
   </div>
 </ion-content>
+

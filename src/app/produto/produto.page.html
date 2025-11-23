@@ -1,0 +1,51 @@
+<ion-header [translucent]="true">
+  <ion-toolbar color="danger">
+    
+    <ion-buttons slot="start">
+      <ion-button (click)="showCompanyInfo()" color="light">
+       <ion-icon name="settings-outline" size="large"></ion-icon>
+      </ion-button>
+
+    </ion-buttons>
+
+    <ion-title>GasOn!</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content color="danger" class="ion-padding">
+  <ion-searchbar placeholder="Buscar produto"></ion-searchbar>
+
+  <div class="produto-destaque">
+    <img
+      src="assets/gass.jpeg"
+      alt="Botijões diversos"
+      style="width: 100%; max-width: 400px; margin: 0 auto; display: block"
+    />
+  </div>
+
+  <ion-grid>
+    <ion-row>
+      <ion-col
+        *ngFor="let p of produtos"
+      >
+        <ion-button
+          expand="block"
+          color="light"
+          (click)="selecionarProduto(p)"
+          [color]="produtoSelecionado?.peso === p.peso ? 'primary' : 'light'"
+        >
+          {{ p.peso }} - R$ {{ p.preco.toFixed(2) }}
+        </ion-button>
+      </ion-col>
+    </ion-row>
+  </ion-grid>
+
+  <ion-button
+    expand="block"
+    color="success"
+    *ngIf="produtoSelecionado"
+    (click)="irParaPagamento()"
+  >
+    Ir para Pagamento
+  </ion-button>
+</ion-content>

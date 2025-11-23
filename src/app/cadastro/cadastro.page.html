@@ -1,0 +1,73 @@
+<ion-header [translucent]="true">
+  <ion-toolbar>
+    <ion-title>Cadastro</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content color="danger" class="ion-padding home-bg" fullscreen>
+  <div class="welcome-text ion-text-center ion-text-bold" style="font-size: 30px; margin-top: 10px;">
+  Efetue o seu cadastro
+</div>
+
+<P></P>
+
+  <form [formGroup]="cadastroForm" (ngSubmit)="handleCadastro()">
+
+    <ion-item>
+      <ion-label position="floating">NOME:</ion-label>
+      <ion-input formControlName="nome" type="text"></ion-input>
+    </ion-item>
+
+    <ion-item>
+      <ion-label position="floating">SOBRENOME:</ion-label>
+      <ion-input formControlName="sobrenome" type="text"></ion-input>
+    </ion-item>
+
+    <ion-item>
+      <ion-label position="floating">EMAIL:</ion-label>
+      <ion-input formControlName="email" type="email"></ion-input>
+    </ion-item>
+
+    <ion-item>
+      <ion-label position="floating">SENHA:</ion-label>
+      <ion-input formControlName="senha" type="password"></ion-input>
+    </ion-item>
+
+    <ion-item>
+      <ion-label position="floating">CPF:</ion-label>
+      <ion-input formControlName="cpf" type="text"></ion-input>
+    </ion-item>
+
+    <ion-item>
+      <ion-label position="floating">CEP:</ion-label>
+      <ion-input formControlName="cep" type="text" maxlength="8"></ion-input>
+    </ion-item>
+
+    <ion-item>
+      <ion-label position="floating">LOGRADOURO:</ion-label>
+      <ion-input formControlName="logradouro" type="text" readonly></ion-input>
+    </ion-item>
+
+    <ion-item>
+      <ion-label position="floating">COMPLEMENTO:</ion-label>
+      <ion-input formControlName="complemento" type="text" readonly></ion-input>
+    </ion-item>
+
+    <ion-item>
+      <ion-label position="floating">BAIRRO:</ion-label>
+      <ion-input formControlName="bairro" type="text" readonly></ion-input>
+    </ion-item>
+
+    <ion-item>
+      <ion-label position="floating">CIDADE:</ion-label>
+      <ion-input formControlName="localidade" type="text" readonly></ion-input>
+    </ion-item>
+
+    <ion-item>
+      <ion-label position="floating">ESTADO:</ion-label>
+      <ion-input formControlName="uf" type="text" readonly></ion-input>
+    </ion-item>
+
+    <ion-button expand="block" type="submit" [disabled]="cadastroForm.invalid">Cadastrar</ion-button>
+  </form>
+</ion-content>

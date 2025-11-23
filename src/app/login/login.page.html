@@ -1,0 +1,28 @@
+<ion-header [translucent]="true">
+  <ion-toolbar color="danger" class="ion-text-center">
+    <ion-title>Faça aqui seu login</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content color="danger" class="ion-padding home-bg" [fullscreen]="true">
+  <!-- Imagem logo abaixo do header -->
+  <div class="imagem-topo" style="text-align:center; margin-bottom: 100px;">
+    <img src="assets/alegria.png" alt="Logo" style="max-width: 250px; height: auto;" />
+  </div>
+  
+  <form [formGroup]="loginForm" (submit)="handleLogin()">
+    <ion-item>
+      <ion-label position="floating">CPF/Email</ion-label>
+      <ion-input type="text" formControlName="cpfEmail"></ion-input>
+    </ion-item>
+
+    <ion-item>
+      <ion-label position="floating">Senha</ion-label>
+      <ion-input type="password" formControlName="senha"></ion-input>
+    </ion-item>
+
+    <ion-button expand="block" type="submit" [disabled]="loginForm.invalid">Entrar</ion-button>
+  </form>
+
+
+</ion-content>

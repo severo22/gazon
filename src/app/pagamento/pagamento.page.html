@@ -1,0 +1,40 @@
+<ion-header [translucent]="true">
+  <ion-toolbar color="danger" class="ion-text-center">
+    <ion-title>Pagamento</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content color="danger" class="ion-padding home-bg" [fullscreen]="true">
+  <h2>Escolha a forma de pagamento </h2> 
+
+  <ion-radio-group (ionChange)="onMetodoChange($event.detail.value)">
+    <ion-list>
+      <ion-item>
+        <ion-label>Cartão de Crédito/Débito online</ion-label>
+        <ion-radio slot="end" value="cartao"></ion-radio>
+      </ion-item>
+      <ion-item>
+        <ion-label>Cartão de Crédito/Débito presencial</ion-label>
+        <ion-radio slot="end" value="cartaopresencial"></ion-radio>
+      </ion-item>
+      <ion-item>
+        <ion-label>Pix online</ion-label>
+        <ion-radio slot="end" value="pix"></ion-radio>
+      </ion-item>
+      <ion-item>
+        <ion-label>Pix presencial</ion-label>
+        <ion-radio slot="end" value="pixpresencial"></ion-radio>
+      </ion-item>
+      <ion-item>
+        <ion-label>Pagamento em Dinheiro</ion-label>
+        <ion-radio slot="end" value="dinheiro"></ion-radio>
+      </ion-item>
+      
+    </ion-list>
+  </ion-radio-group>
+
+  <ion-button expand="block" color="primary" (click)="processarPagamento()">Confirmar Pagamento</ion-button>
+
+
+</ion-content>
+

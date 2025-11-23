@@ -1,0 +1,18 @@
+<ion-header [translucent]="true">
+  <ion-toolbar color="danger">
+    <ion-title></ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content class="ion-text-center" [fullscreen]="true" color="danger">
+  <div style="display: flex; flex-direction: column; align-items: center; justify-content: center; height: 100%;">
+    <img src="assets/1.png" alt="Sucesso" style="width: 300vw; max-width: 270px; margin-top: 90px;"/>
+    <ion-title
+      style="color: white; margin-top: 62px; font-weight: bold; font-size: 2.2rem; text-shadow: 1px 1px 8px #a00;">
+      Sucesso!
+    </ion-title>
+    <ion-button expand="block" color="primary" style="margin-top: 64px;" (click)="voltarHome()">
+      Voltar para o início
+    </ion-button>
+  </div>
+</ion-content>
